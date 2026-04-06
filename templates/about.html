@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Hệ thống Đặt phòng Khách sạn - Giới Thiệu">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <title>Palatin Hotel - Giới Thiệu</title>
+
+    <link rel="icon" href="{{ url_for('static', filename='img/core-img/favicon.ico') }}">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <div class="preloader d-flex align-items-center justify-content-center">
+        <div class="cssload-container">
+            <div class="cssload-loading"><i></i><i></i><i></i><i></i></div>
+        </div>
+    </div>
+
+    <header class="header-area">
+        <div class="palatin-main-menu">
+            <div class="classy-nav-container breakpoint-off">
+                <div class="container">
+                    <nav class="classy-navbar justify-content-between" id="palatinNav">
+                        <a href="{{ url_for('index') }}" class="nav-brand"><img src="{{ url_for('static', filename='img/core-img/logo.png') }}" alt=""></a>
+
+                        <div class="classy-navbar-toggler">
+                            <span class="navbarToggler"><span></span><span></span><span></span></span>
+                        </div>
+
+                        <div class="classy-menu">
+                            <div class="classycloseIcon">
+                                <div class="cross-wrap"><span class="top"></span><span class="bottom"></span></div>
+                            </div>
+
+                            <div class="classynav">
+                                <ul>
+                                    <li><a href="{{ url_for('index') }}">Trang Chủ</a></li>
+                                    <li class="active"><a href="{{ url_for('about') }}">Giới Thiệu</a></li>
+                                    <li><a href="{{ url_for('rooms') }}">Phòng</a></li>
+                                    <li><a href="{{ url_for('blog') }}">Giới Thiệu</a></li>
+                                    <li><a href="{{ url_for('contact') }}">Liên Hệ</a></li>
+                                </ul>
+
+                                <div class="menu-btn">
+                                    <a href="#" class="btn palatin-btn">Đăng Nhập Quản Trị</a>
+                                </div>
+                            </div>
+                        </div>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </header>
+    <section class="breadcumb-area bg-img d-flex align-items-center justify-content-center" style="background-image: url('{{ url_for('static', filename='img/bg-img/bg-2.jpg') }}');">
+        <div class="bradcumbContent">
+            <h2>Về Chúng Tôi</h2>
+        </div>
+    </section>
+    <section class="about-us-area">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-12 col-lg-6">
+                    <div class="about-text mb-100 mt-50">
+                        <div class="section-heading">
+                            <div class="line-"></div>
+                            <h2>Nơi Lưu Giữ Kỷ Niệm</h2>
+                        </div>
+                        <p>Chúng tôi tự hào là một trong những khu nghỉ dưỡng hàng đầu, mang đến cho khách hàng những trải nghiệm dịch vụ đẳng cấp 5 sao. Với không gian sang trọng, hòa mình vào thiên nhiên, đây là điểm đến lý tưởng để bạn tận hưởng những phút giây thư giãn tuyệt vời bên gia đình và người thân.</p>
+                        <a href="#" class="btn palatin-btn mt-50">Khám Phá Thêm</a>
+                    </div>
+                </div>
+
+                <div class="col-12 col-lg-6">
+                    <div class="about-thumbnail mb-100 mt-50">
+                        <img src="{{ url_for('static', filename='img/bg-img/2.jpg') }}" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="our-milestones section-padding-100-0 bg-img bg-overlay bg-fixed" style="background-image: url('{{ url_for('static', filename='img/bg-img/bg-4.jpg') }}');">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-12 col-lg-8">
+                    <div class="section-heading text-center white">
+                        <div class="line-"></div>
+                        <h2>Cột Mốc Của Chúng Tôi</h2>
+                        <p>Những con số biết nói minh chứng cho sự nỗ lực không ngừng nghỉ của đội ngũ nhân viên nhằm mang lại chất lượng phục vụ hoàn hảo nhất.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="single-cool-fact mb-100 wow fadeInUp" data-wow-delay="300ms">
+                        <div class="scf-text">
+                            <i class="icon-cocktail-1"></i>
+                            <h2><span class="counter">231</span></h2>
+                            <p>Đồ uống / ngày</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="single-cool-fact mb-100 wow fadeInUp" data-wow-delay="500ms">
+                        <div class="scf-text">
+                            <i class="icon-swimming-pool"></i>
+                            <h2><span class="counter">3</span></h2>
+                            <p>Hồ Bơi</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="single-cool-fact mb-100 wow fadeInUp" data-wow-delay="700ms">
+                        <div class="scf-text">
+                            <i class="icon-resort"></i>
+                            <h2><span class="counter">79</span></h2>
+                            <p>Phòng Nghỉ</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="single-cool-fact mb-100 wow fadeInUp" data-wow-delay="900ms">
+                        <div class="scf-text">
+                            <i class="icon-restaurant"></i>
+                            <h2><span class="counter">25</span></h2>
+                            <p>Khu Căn Hộ</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="footer-area">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="copywrite-text mt-30 text-center">
+                        <p>Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved | Hệ thống Demo Automation Test xây dựng bởi Sinh viên CNTT</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="{{ url_for('static', filename='js/jquery/jquery-2.2.4.min.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/bootstrap/popper.min.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/bootstrap/bootstrap.min.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/plugins/plugins.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/active.js') }}"></script>
+</body>
+
+</html>
