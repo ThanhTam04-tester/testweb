@@ -98,4 +98,5 @@ def book_room():
     return jsonify({'message': 'Đặt phòng thành công!'}), 201
 
 if __name__ == '__main__':
-    app.run(debug=True)
+    # host='0.0.0.0' giúp Jenkins từ máy ảo WSL có thể nhìn thấy web này
+    app.run(host='0.0.0.0', port=5000, debug=True)
